@@ -1,0 +1,36 @@
+body{
+font-family:Arial;
+background:#f5f7fa;
+padding:30px;
+}
+
+h2{
+margin-bottom:20px;
+}
+
+.add-btn{
+background:#062b63;
+color:#fff;
+padding:12px 18px;
+text-decoration:none;
+border-radius:8px;
+display:inline-block;
+margin-bottom:20px;
+}
+
+table{
+width:100%;
+background:#fff;
+border-collapse:collapse;
+}
+
+th,td{
+padding:14px;
+border:1px solid #eee;
+text-align:left;
+}
+
+img{
+border-radius:8px;
+object-fit:cover;
+}
